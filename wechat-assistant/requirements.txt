@@ -1,0 +1,9 @@
+# 微信助手依赖
+# 注意：wechatauto-replica 的依赖 winsdk 在 Python 3.12/3.13 上没有预编译包，
+# 直接 pip install wechatauto-replica 会失败。请按 README 的两步安装：
+#   1) pip install uiautomation pywin32 pyperclip Pillow psutil colorama cryptography imageio-ffmpeg zstandard PyYAML requests
+#   2) pip install wechatauto-replica --no-deps
+# winsdk 仅影响可选的 OCR 发送路径，本项目用不到。
+wechatauto-replica>=1.2.9
+PyYAML>=6.0
+requests>=2.31
